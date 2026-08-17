@@ -1,3 +1,4 @@
+# kr169, 13.862, Skycrafter, 2026-08-14
 0 seed 29553475
 0 accel 1
 6660 steer -127
